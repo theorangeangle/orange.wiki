@@ -11,17 +11,20 @@ If you are reading this section in particular, then welcome to the team! There a
 *Whitelist and Ingame Admin*: http://94.237.89.236:8336/ - create an account and ask an existing admin to give your account elevated permissions. This is where you can add or remove players from the whitelist and banlist. After your account has elevated permissions, find the token on your account page and link it ingame with the command `!playerManager register {token}` to have ingame admin synced to all connected servers.
 
 Now, for discord:
-* #moderation-requests is our channel where people ping us about stuff. server resets, griefers needing to be dealt with, discord support, general support ("how do i join the game") and more will all show up in there. If the moderator role gets pinged and nobody else is typing, feel free to troubleshoot to the best of your abilty or ping a higher up if you can't
-
-* #moderator-guide is for internal updates (and a link to the full guide, on our github)
-* #moderation-log is where we throw ban evidence
-* #dev-discussion is where more technical stuff goes on (that i don't understand) related to github and the scenario
-* #community-admin-chat is where staff from most communities come together to discuss, plan, and trade bans like a game of go fish.
-* #omni-log is where all message deletions/edits are recorded, along with all activity in #moderation-requests 
-* #bot-playground is where we do bot stuff that is confusing to the public,
-* and #welcome-channel is where all server joins/leaves are logged.
-
-
+* #todo-list is our channel for typing out any issues that we need to fix, sooner rather than later. There is no protocol for dealing with things in this channel currently but if you see something and know how to fix the problem, go for it! And react with a check mark when it has been resolved.
+* #errors is for posting crash logs, server logs, desync reports, or screenshots of stuff breaking. Try to keep this channel somewhat free of discussion, and use the following channel instead.
+* #development, just like the name implies, is for feature development and bug fixing. This is the "technical" channel and is encouraged for use when tackling any bug report tickets, things in the todo list, or issues from the error channel. If you spend a lot of time here, the "Wizard" role might be granted (or you can opt in by assigning it to yourself) to signify that you are on-call to help and get pinged when technical stuff goes wrong.
+* #info-decisions is the internal announcements channel, and a good place to find commonly used links.
+* #general is the common room for all staff, as well as some factorio devs. It has no set purpose (like many other general channels) but many messages have been pinned with important information. 
+* #gfx is the home for all things graphics-related, notably the online map and assets for content creators to use. Speak with Zr4g0n or Cooldude if you want to help in this department. 
+* #mapgen is where we plan out the maps to be generated and then launched, typically on a "1 new node per day" basis. The process is a little complicated so check the pinned messages if you want to suggest a map. We are always tweaking the map balance as people give feedback about the nodes being too easy or hard (usually, too easy).
+* #offtopic - self implied name, where to take discussion to keep another channel clean or to goof off. Even us admins need to blow off steam :D
+* #project-tardis while it needs a better name, this is the channel for planning our *next* event, launch date VERY TBD (after this clusterfuck, we will need a few weeks of unwinding before fixing and rewriting stuff) but at the least not until 2020, or when factorio hits 1.0. Throw your ideas in here about what we should change for the next time around, from ingame features to core backend programs. 
+* #discord-specifics our meta channel, for talking about changes to the discord guild itself. 
+* #bug-discussion a duplicate of #development, that will likely be merged at some point in the near future.
+* #ticket-talk for when you want to talk about individual tickets with the rest of the support team, or ask about the ticketing system in general. We use a ticketing system for whitelist requests, bug reports, ban appeals, and general issues and this will be discussed in detail later.
+* #voice-talk for when you need to link something for an admin while talking in a VC, or if you don't have a mic and want to try and communicate :D 
+* Admin voice - a voice channel only joinable by admins, commonly used to plan stuff when talking is easier than typing.
 ### RedMew's mission statement and two immutable rules  
 
 RedMew aims to provide entertaining maps for players on our servers. We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
