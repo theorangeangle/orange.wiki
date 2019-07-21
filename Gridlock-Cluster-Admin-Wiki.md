@@ -6,10 +6,9 @@ The learning curve for becoming a moderator/admin can be steep (figuring out the
 
 If you are reading this section in particular, then welcome to the team! There are two main places you should get familiar with:
 
-https://panel.factorio.events - ask an existing admin to create you an account for access to:
-* *Servers*: Access to the server console, start/stop buttons,  multiplayer options area and maps. This is where you can handle most of the server-technical stuff (like updating the docker container, restarting the master, etc), along with the stop/start buttons for each node and options for "reinstalling" which serves as a method to update the factorio version, among other things.
-* *Bans*: Access to the list of all banned members with a name, reason, admin and option to unban. You can also ban people from here. All bans/unbans are synced with the running servers
-* *Scenario Data*: Where you can give people regular and donator rank.
+*Servers:* https://panel.factorio.events - ask an existing admin to create you an account for access to the server console, start/stop buttons,  multiplayer options area and maps. This is where you can handle most of the server-technical stuff (like updating the docker container, restarting the master, etc), along with the file/save manager for each node and options for "reinstalling" which serves as a method to update the factorio version, among other things.
+
+*Whitelist and Ingame Admin*: http://94.237.89.236:8336/ - create an account and ask an existing admin to give your account elevated permissions. This is where you can add or remove players from the whitelist and banlist. After your account has elevated permissions, find the token on your account page and link it ingame with the command `!playerManager register {token}` to have ingame admin synced to all connected servers.
 
 Now, for discord:
 * #moderation-requests is our channel where people ping us about stuff. server resets, griefers needing to be dealt with, discord support, general support ("how do i join the game") and more will all show up in there. If the moderator role gets pinged and nobody else is typing, feel free to troubleshoot to the best of your abilty or ping a higher up if you can't
