@@ -51,10 +51,6 @@ So hopefully you have an idea of what we want in an admin, now we'll go over wha
 
 #### Communication
 
-`/a` Will send a chat to all other admins, and only to other admins.  
-`/popup <message>` creates a text window on all players' screens giving them the message you write. If you want them to know who it's from, please sign the message.  
-`/popup-player <name> <message>` has the same effect as `/popup`, but only for the named player.  
-
 #### Getting around the map  
 
 The `/tp` command has 3 distinct uses:  
@@ -67,24 +63,16 @@ The `/tp` command has 3 distinct uses:
 
 ##### Evidence gathering  
 
-`/find <name>` creates an alert you can click on to find the location of a player.  
+
 `/open <name>` opens the player's character gui, allowing you to see all items they have in their: inventory, quickbar, trash slots, equipment.  
-`/watch <name>` opens a camera to watch a player.  
-`/whois <player>` prints out a variety of stats about a player  
-`/whois <player> yes` will also give you a readout of their inventory  
+ 
 
 ##### Punishing  
 
-`/jail` and `/unjail` both take a `<name>` and place that player into a permissions group which prevents any action other than chatting.  
-`/probation <add|remove> <name>` adds or removes probation rank from a player. Probation restricts what players can do, such as never being allowed to use a deconstruction planner, not being allowed to use redmew `/commands`, etc.  
-`/purge <name>` removes a player's messages from the chat log (for cases of hate speech, etc.).  
 `/kick <name>` kicks the player from the server.  
 `/ban <name> <reason>` bans the player from the server. 
->You need to include the reason for the ban and the link to discord to allow them to appeal. 
-Your name and the time/date will automatically be entered into the ban log. Bans without a reason will not be upheld if a player appeals. If a player is already banned, a new `/ban` will overwrite the previous, this means you can modify the ban reason if you made a mistake. You do not need to `/unban` them to issue a new ban reason.  
-If you have evidence of the infraction(s) such as screenshots, video, etc. it can be placed into the #moderation-log channel on discord so that, in the event of an appeal, we have something concrete to point at.  
-
-A sample ban: `/ban Valansch Griefing power poles. To appeal visit redmew.com/discord`  
+>You need to include the reason for the ban and the link to discord to allow them to appeal. Please remember to log this in the "Gridlock Cluster Infractions" tab on the whitelist spreadsheet. 
+A sample ban: `/ban Valansch Griefing power poles. To appeal visit panel.factorio.events/discord`  
 
 "What should a ban reason look like?"  
 Every moderator and admin can look at the full banlist at any time. It should give an idea of what level of detail is expected for a ban to withstand scrutiny. <https://redmew.com/admin/bans>  
