@@ -26,7 +26,7 @@ Now, for discord:
 * #voice-talk for when you need to link something for an admin while talking in a VC, or if you don't have a mic and want to try and communicate :D 
 * Admin voice - a voice channel only joinable by admins, commonly used to plan stuff when talking is easier than typing.
 
-### Gridlock's mission statement and admin rules  
+### Gridlock's mission statement and rules  
 
 The goal of community-run events such as gridlock is to push the limits of factorio and have fun while doing it, typically with an added challenge and ultimate goal. Our servers are open to join, and we use a system of "trust, but verify" to restrict some permissions (to make our job easier). In these events, we want to provide a good atmosphere for players (and staff) to work together, with minimal conflict.
 
