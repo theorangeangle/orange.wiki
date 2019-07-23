@@ -25,17 +25,20 @@ Now, for discord:
 * #ticket-talk for when you want to talk about individual tickets with the rest of the support team, or ask about the ticketing system in general. We use a ticketing system for whitelist requests, bug reports, ban appeals, and general issues and this will be discussed in detail later.
 * #voice-talk for when you need to link something for an admin while talking in a VC, or if you don't have a mic and want to try and communicate :D 
 * Admin voice - a voice channel only joinable by admins, commonly used to plan stuff when talking is easier than typing.
-### RedMew's mission statement and two immutable rules  
 
-RedMew aims to provide entertaining maps for players on our servers. We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
+### Gridlock's mission statement and admin rules  
 
-In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/kick`, etc. before a full ban).  
+The goal of community-run events such as gridlock is to push the limits of factorio and have fun while doing it, typically with an added challenge and ultimate goal. Our servers are open to join, and we use a system of "trust, but verify" to restrict some permissions (to make our job easier). In these events, we want to provide a good atmosphere for players (and staff) to work together, with minimal conflict.
 
-The other case for immediate ban is clear and intentional griefing. Defining griefing can be difficult, but a general rule of thumb would be: intentionally trying to reduce the productivity of the base, especially by means of stopping belt, fluid, or electricity flow.  
+In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/kick`, etc. before a full ban). Please note that as a staff member, you are held to a higher standard than players and must take things into perspective before using your tools to intervene in a situation - with great power comes great responsibility. 
+
+The other case for immediate ban is clear and intentional griefing. Defining griefing can be difficult, but a general rule of thumb would be: intentionally trying to reduce the productivity of the base, especially by means of stopping belt, fluid, or electricity flow. Players make mistakes sometimes, and it is always better to educate rather than incarcatate.
+
+And as always, take care when enforcing event-specific rules.  
 
 ### What is expected of admins/moderators  
 
-We have no expectations or requirements of your time outside of when you are playing Factorio on the RedMew servers.  
+We have no expectations or requirements of your time outside of when you are playing Factorio on the community servers.  
 
 If and when you are playing on RedMew servers there is an expectation that you fill the role of a moderator/admin and respond to users' reports and/or your own observations of rules infractions. Our rules are pretty straightforward: no griefing, no hate speech, no personal insults, no harassment. These rules are not all-inclusive and mods/admins are allowed to use their discretion to punish actions they deem to be harmful to the RedMew community or the map/game/server. In general if you see someone breaking the rules you should use `/jail` them to prevent further harm then question them via `/w` whispers to see if there is a reasonable explanation for their actions. Some players do not pay attention to chat, so `/popup-player` can be useful in those cases. In the event someone leaves without providing sufficient reasons for their actions, punishment can be administered *in absentia*.  
 
